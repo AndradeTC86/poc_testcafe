@@ -4,11 +4,11 @@
   "description": "POC para avaliação do TestCafe",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "testcafe --config-file testcafe.config.js"
   },
   "author": "thiago.andrade",
   "license": "ISC",
   "dependencies": {
-    "testcafe": "^3.6.2"
+    "testcafe": "^3.7.9"
   }
 }
